@@ -3,3 +3,4 @@
 -- Add any additional options here
 
 vim.opt.spelllang = { "es", "en" }
+vim.opt.wrap = true
